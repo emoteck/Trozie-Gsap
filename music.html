@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music | T.Rozie</title>
+  <meta name="description" content="Explore T.Rozie's music, videos, albums, and streaming platforms.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/favicon.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    /* Additional styles specific to music page */
+    .music-hero {
+      height: 50vh;
+      background: linear-gradient(to bottom, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.9)), url('images/music-bg.jpg');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .music-section {
+      padding: 5rem 0;
+    }
+
+    .music-grid {
+      margin-bottom: 4rem;
+    }
+
+    .music-item {
+      margin-bottom: 2rem;
+    }
+
+    .music-item-info {
+      margin-top: 1rem;
+    }
+
+    .music-item-title {
+      font-size: 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .music-item-meta {
+      font-size: 0.9rem;
+      color: rgba(255, 229, 204, 0.7);
+      margin-bottom: 1rem;
+    }
+
+    .album-section {
+      padding: 5rem 0;
+      background-color: rgba(161, 19, 18, 0.1);
+    }
+
+    .album-grid {
+      display: grid;
+      grid-template-columns: repeat(1, 1fr);
+      gap: 2rem;
+    }
+
+    @media (min-width: 576px) {
+      .album-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 992px) {
+      .album-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .album-item {
+      background-color: rgba(0, 0, 0, 0.3);
+      border-radius: 5px;
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .album-item:hover {
+      transform: translateY(-10px);
+    }
+
+    .album-cover {
+      position: relative;
+      overflow: hidden;
+      aspect-ratio: 1 / 1;
+    }
+
+    .album-cover img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .album-item:hover .album-cover img {
+      transform: scale(1.05);
+    }
+
+    .album-info {
+      padding: 1.5rem;
+    }
+
+    .album-title {
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .album-year {
+      font-size: 0.9rem;
+      color: var(--deep-red);
+      margin-bottom: 1rem;
+    }
+
+    .album-tracks {
+      font-size: 0.9rem;
+      color: rgba(255, 229, 204, 0.7);
+    }
+
+    .platform-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+      padding: 2rem;
+    }
+
+    .platform-icon {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Custom Cursor -->
+  <div class="cursor"></div>
+
+  <!-- Navigation -->
+  <div class="nav-container">
+    <div class="logo">T.ROZIE</div>
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <!-- Navigation Overlay -->
+  <div class="nav-overlay">
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="music.html">Music</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Music Hero Section -->
+  <section class="music-hero">
+    <div class="container">
+      <h1 class="hero-title">Music</h1>
+    </div>
+  </section>
+
+  <!-- Featured Videos Section -->
+  <section class="music-section">
+    <div class="container">
+      <h2 class="section-title fade-in">Featured Videos</h2>
+      <div class="music-grid">
+        <div class="music-item">
+          <div class="video-container fade-in">
+            <iframe width="560" height="315"
+              src="https://www.youtube.com/embed/jKffsDO3AxI?autoplay=1&mute=1&loop=1&playlist=jKffsDO3AxI&rel=0"
+              title="T.Rozie - Tragic (Official Music Video)" frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen></iframe>
+          </div>
+          <div class="music-item-info fade-in">
+            <h3 class="music-item-title">Tragic</h3>
+            <p class="music-item-meta">Official Music Video • Released: April 2023</p>
+            <p>The breakthrough single that defined T.Rozie's signature sound. "Tragic" explores themes of personal
+              transformation through adversity, set against a backdrop of hypnotic beats and atmospheric production.</p>
+          </div>
+        </div>
+
+        <div class="music-item">
+          <div class="video-container fade-in">
+            <iframe width="560" height="315"
+              src="https://www.youtube.com/embed/mcJYFIWfx4A?autoplay=1&mute=1&loop=1&playlist=mcJYFIWfx4A&rel=0"
+              title="YouTube Video" frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen></iframe>
+          </div>
+          <div class="music-item-info fade-in">
+            <h3 class="music-item-title">Mess It Up</h3>
+            <p class="music-item-meta">Official Music Video • Released: July 2023</p>
+            <p>The follow-up single to "Tragic" showcases T.Rozie's versatility with a more uptempo, dance-oriented
+              production while maintaining the emotional depth that fans have come to expect.</p>
+          </div>
+        </div>
+
+        <div class="music-item">
+          <div class="video-container fade-in">
+            <iframe width="560" height="315"
+              src="https://www.youtube.com/embed/3OMJ8t1NSXw?autoplay=1&mute=1&loop=1&playlist=3OMJ8t1NSXw&rel=0"
+              title="YouTube Video" frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen></iframe>
+          </div>
+
+          <div class="music-item-info fade-in">
+            <h3 class="music-item-title">T.Rozie "Toxic" (Official Video)</h3>
+            <p class="music-item-meta">Official Music Video • Released: November 2022</p>
+            <p>The collaboration that introduced T.Rozie to a wider audience. Working with producer MaxWave, this track
+              blends electronic elements with soulful vocals for an unforgettable listening experience.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Albums Section -->
+  <section class="album-section">
+    <div class="container">
+      <h2 class="section-title fade-in">Discography</h2>
+      <div class="album-grid">
+        <div class="album-item fade-in">
+          <div class="album-cover">
+            <img src="images/luv it here.jpg" alt="Metamorphosis Album Cover">
+          </div>
+          <div class="album-info">
+            <h3 class="album-title">Luv It Here</h3>
+            <p class="album-year">2024</p>
+            <p class="album-tracks"> Track</p>
+            <a href="https://open.spotify.com/track/4t3sOmT3shxEHWejcBBYS0?si=f3dc39bf7491481f" class="btn">Listen
+              Now</a>
+          </div>
+        </div>
+
+        <div class="album-item fade-in">
+          <div class="album-cover">
+            <img src="images/boy.jpg" alt="Midnight Thoughts EP Cover">
+          </div>
+          <div class="album-info">
+            <h3 class="album-title">Boy</h3>
+            <p class="album-year">2018</p>
+            <p class="album-tracks">6 Tracks</p>
+            <a href="https://open.spotify.com/track/4wCW3J5oLToxaPxhuxvDQ7?si=be0d6a793ecc4f84" class="btn">Listen
+              Now</a>
+          </div>
+        </div>
+
+        <div class="album-item fade-in">
+          <div class="album-cover">
+            <img src="images/snl tro.jpg" alt="Remixed Singles Cover">
+          </div>
+          <div class="album-info">
+            <h3 class="album-title">Snl</h3>
+            <p class="album-year">2023</p>
+            <p class="album-tracks">8 Tracks • 36 Minutes</p>
+            <a href="https://open.spotify.com/track/5kuxoBhqWLv6qJ1bGcrw6c?si=6d19f1cbd1ff438e" class="btn">Listen
+              Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Streaming Platforms Section -->
+  <section class="platforms-section">
+    <div class="container">
+      <h2 class="section-title fade-in">Listen Everywhere</h2>
+      <div class="music-platforms">
+        <a href="https://open.spotify.com/artist/2FQ5lwDr95dCpxIJifwVyJ?si=3ACM3WNZTqWs0XnLWTY0bg"
+          class="platform-card">
+          <div class="platform-icon">
+            <i class="fab fa-spotify"></i>
+          </div>
+          <h3>Spotify</h3>
+        </a>
+
+        <a href="https://music.apple.com/us/artist/t-rozie/1578977680" class="platform-card">
+          <div class="platform-icon">
+            <i class="fab fa-apple"></i>
+          </div>
+          <h3>Apple Music</h3>
+        </a>
+
+        <a href="https://soundcloud.com/info-rozie" class="platform-card">
+          <div class="platform-icon">
+            <i class="fab fa-soundcloud"></i>
+          </div>
+          <h3>SoundCloud</h3>
+        </a>
+
+        <a href="https://itsrozie.bandcamp.com/" class="platform-card">
+          <div class="platform-icon">
+            <i class="fab fa-bandcamp"></i>
+          </div>
+          <h3>Bandcamp</h3>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 T.Rozie. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="js/main.js"></script>
+  <script src="js/gsap-animations.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | T.Rozie</title>
+  <meta name="description"
+    content="Learn about music artist T.Rozie, biography, career milestones, and artistic journey.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/favicon.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    /* Additional styles specific to about page */
+    .about-hero {
+      height: 50vh;
+      background: linear-gradient(to bottom, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.9)), url('images/about-bg.jpg');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .about-section {
+      padding: 5rem 0;
+    }
+
+    .about-content {
+      margin-bottom: 4rem;
+    }
+
+    .about-text {
+      margin-bottom: 2rem;
+    }
+
+    .timeline {
+      position: relative;
+      padding-left: 2rem;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 2px;
+      height: 100%;
+      background-color: var(--deep-red);
+    }
+
+    .stats-section {
+      background-color: rgba(161, 19, 18, 0.1);
+      padding: 5rem 0;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .stats-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .stat-item {
+      text-align: center;
+    }
+
+    .stat-number {
+      font-size: 3rem;
+      font-weight: 700;
+      color: var(--deep-red);
+      margin-bottom: 0.5rem;
+    }
+
+    .stat-label {
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Custom Cursor -->
+  <div class="cursor"></div>
+
+  <!-- Navigation -->
+  <div class="nav-container">
+    <div class="logo">T.ROZIE</div>
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <!-- Navigation Overlay -->
+  <div class="nav-overlay">
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="music.html">Music</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- About Hero Section -->
+  <section class="about-hero">
+    <div class="container">
+      <h1 class="hero-title">About T.Rozie</h1>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section">
+    <div class="container">
+      <div class="about-content">
+        <div class="about-image fade-in">
+          <img src="images/iamrozie0.jpg" alt="T.Rozie performing on stage">
+        </div>
+        <div class="about-text fade-in">
+          <h2>The Story</h2>
+          <p>Born in the heart of Chicago's vibrant music scene, T.Rozie began their musical journey at the age of 12,
+            experimenting with beats in their parents' basement. What started as a hobby quickly evolved into a passion
+            that would define their life's purpose.</p>
+          <p>Drawing inspiration from a diverse range of influences—from classic soul and jazz to contemporary
+            electronic and hip-hop—T.Rozie has crafted a sound that defies traditional genre boundaries. Their music is
+            characterized by hypnotic beats, soulful vocals, and lyrics that explore themes of personal growth, societal
+            challenges, and human connection.</p>
+          <p>After years of underground performances and independent releases that garnered a dedicated following,
+            T.Rozie caught the attention of industry veterans with their breakthrough single "Tragic" in 2023. The
+            track's innovative production and emotional depth showcased their unique artistic vision, establishing them
+            as one of music's most exciting emerging talents.</p>
+          <p>Beyond music production, T.Rozie is known for electrifying live performances that blend technical precision
+            with raw emotional energy. Each show is a carefully crafted experience, featuring stunning visuals, dynamic
+            lighting, and moments of genuine connection with the audience.</p>
+        </div>
+      </div>
+
+      <h2 class="section-title fade-in">Career Timeline</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-year">2018</div>
+          <h3>First Independent EP</h3>
+          <p>Released debut EP "Midnight Thoughts" on SoundCloud, gaining attention in underground music circles.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-year">2020</div>
+          <h3>Local Recognition</h3>
+          <p>Won "Best New Artist" at the Chicago Independent Music Awards. Began performing at local venues throughout
+            the Midwest.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-year">2022</div>
+          <h3>Collaboration Success</h3>
+          <p>Featured on chart-topping producer MaxWave's single "Elevate," introducing T.Rozie's sound to a wider
+            audience.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-year">2023</div>
+          <h3>Breakthrough Single</h3>
+          <p>Released "Tragic," which went viral on streaming platforms and social media, accumulating over 10 million
+            streams in its first month.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-year">2024</div>
+          <h3>Debut Album & Tour</h3>
+          <p>Released critically acclaimed debut album "Metamorphosis" and embarked on a nationwide tour, selling out
+            venues across major cities.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-year">2025</div>
+          <h3>Global Expansion</h3>
+          <p>Currently working on sophomore album while expanding tour to international venues across Europe and Asia.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item scale-in">
+          <div class="stat-number">50M+</div>
+          <div class="stat-label">Total Streams</div>
+        </div>
+
+        <div class="stat-item scale-in">
+          <div class="stat-number">120+</div>
+          <div class="stat-label">Live Shows</div>
+        </div>
+
+        <div class="stat-item scale-in">
+          <div class="stat-number">15</div>
+          <div class="stat-label">Countries Toured</div>
+        </div>
+
+        <div class="stat-item scale-in">
+          <div class="stat-number">3</div>
+          <div class="stat-label">Industry Awards</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Philosophy Section -->
+  <section class="philosophy-section">
+    <div class="container">
+      <h2 class="section-title fade-in">Artistic Philosophy</h2>
+      <div class="philosophy-content fade-in">
+        <p>"Music is more than entertainment—it's a universal language that connects us across all barriers. I create to
+          express the inexpressible, to give voice to emotions that words alone cannot capture. Every track is a piece
+          of my soul, every performance a shared moment of truth between me and the audience. I don't believe in
+          boundaries between genres or traditions—only in authentic expression and the endless pursuit of sonic
+          innovation."</p>
+        <p class="quote-attribution">— T.Rozie</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 T.Rozie. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="js/main.js"></script>
+  <script src="js/gsap-animations.js"></script>
+</body>
+
+</html>
